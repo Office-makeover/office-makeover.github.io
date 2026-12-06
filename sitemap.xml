@@ -3,9 +3,1249 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://office-makeover.github.io/</loc>
-    <lastmod>2026-11-29T06:51:29Z</lastmod>
+    <lastmod>2026-12-06T06:56:12Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/black-and-white-bedroom-decor/</loc>
+    <lastmod>2026-12-05T22:47:01Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>11 black and white bedroom decor: Professional Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-bedroom-layout-ideas/</loc>
+    <lastmod>2026-12-05T22:36:14Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-bedroom-layout-ideas.jpeg</image:loc>
+      <image:title>7 small bedroom layout ideas for a Perfect Room</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/effortless-home-design-ideas/</loc>
+    <lastmod>2026-12-05T20:44:59Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/effortless-home-design-ideas.jpeg</image:loc>
+      <image:title>12 effortless home design ideas to refresh your space</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-bedroom-layout-with-desk/</loc>
+    <lastmod>2026-12-05T20:39:09Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-bedroom-layout-with-desk.jpeg</image:loc>
+      <image:title>9 Small Bedroom Layout With Desk Ideas for Space</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/blue-woven-curtains-guide/</loc>
+    <lastmod>2026-12-05T20:33:09Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/blue-woven-curtains-guide.jpeg</image:loc>
+      <image:title>8 blue woven curtains: Expert Interior Styling Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/paint-colors-for-honey-oak/</loc>
+    <lastmod>2026-12-05T20:26:36Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/paint-colors-for-honey-oak.jpeg</image:loc>
+      <image:title>7 Paint Colors for Honey Oak: Best Designer Picks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/craft-room-office-combo/</loc>
+    <lastmod>2026-12-04T13:17:52Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/craft-room-office-combo.jpeg</image:loc>
+      <image:title>8 Craft Room Office Combo Ideas to Maximize Space</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-bedroom-aesthetic-ideas/</loc>
+    <lastmod>2026-12-04T13:11:55Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-bedroom-aesthetic-ideas.jpeg</image:loc>
+      <image:title>Small-bedroom-aesthetic: 7 small bedroom aesthetic</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/led-strip-lighting-bedroom-small-space-ideas/</loc>
+    <lastmod>2026-12-04T11:51:35Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/led-strip-lighting-bedroom-small-space-ideas.jpeg</image:loc>
+      <image:title>8 led strip lighting bedroom ideas for small rooms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bright-small-bedroom-ideas-guide/</loc>
+    <lastmod>2026-12-04T11:48:29Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bright-small-bedroom-ideas-guide.jpeg</image:loc>
+      <image:title>7 bright small bedroom ideas: Modern Styling Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/wood-panel-wall-ideas/</loc>
+    <lastmod>2026-12-04T11:45:39Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/wood-panel-wall-ideas.jpeg</image:loc>
+      <image:title>8 wood panel wall ideas: High-End Designs</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/organic-shape-wool-area-rug-designs/</loc>
+    <lastmod>2026-12-04T11:42:11Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/organic-shape-wool-area-rug-designs.jpeg</image:loc>
+      <image:title>11 organic shape wool area rug ideas for bedrooms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/built-in-wardrobe-open-shelving-ideas/</loc>
+    <lastmod>2026-12-04T11:38:18Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/built-in-wardrobe-open-shelving-ideas.jpeg</image:loc>
+      <image:title>10 built-in wardrobe open shelving: Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/olive-and-cream-bedroom/</loc>
+    <lastmod>2026-12-04T11:34:22Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/olive-and-cream-bedroom.jpeg</image:loc>
+      <image:title>8 Olive and Cream Bedroom Ideas for a Serene Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/practical-guest-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T11:31:36Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/practical-guest-bedroom-ideas.jpeg</image:loc>
+      <image:title>Practical-guest-bedroom-ideas: Expert Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/affordable-american-bedroom-decor-styles/</loc>
+    <lastmod>2026-12-04T11:28:24Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/affordable-american-bedroom-decor-styles.jpeg</image:loc>
+      <image:title>5 affordable american bedroom decor: Stylish Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/boho-bedroom-navy-accent-wall/</loc>
+    <lastmod>2026-12-04T11:26:17Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/boho-bedroom-navy-accent-wall.jpeg</image:loc>
+      <image:title>8 boho bedroom navy accent wall: Modern Styling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/faux-fur-throw-blanket-bedroom-design/</loc>
+    <lastmod>2026-12-04T11:23:02Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/faux-fur-throw-blanket-bedroom-design.jpeg</image:loc>
+      <image:title>8 faux fur throw blanket Bedroom Design Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/navy-blue-bedroom-ideas-2/</loc>
+    <lastmod>2026-12-04T04:25:44Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/navy-blue-bedroom-ideas-2.jpeg</image:loc>
+      <image:title>1 Navy Blue Bedroom Ideas for Modern Luxury</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/dark-whimsical-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T04:24:27Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/dark-whimsical-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>7 dark whimsical bedroom decor ideas for your home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/layered-bedding-ideas/</loc>
+    <lastmod>2026-12-04T04:20:59Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/layered-bedding-ideas.jpeg</image:loc>
+      <image:title>7 layered bedding ideas: Transform Your Sanctuary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/old-hollywood-glam-bedroom/</loc>
+    <lastmod>2026-12-04T04:18:05Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/old-hollywood-glam-bedroom.jpeg</image:loc>
+      <image:title>12 old hollywood glam bedroom: Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/romantic-bedroom-aesthetic-ideas/</loc>
+    <lastmod>2026-12-04T04:14:17Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/romantic-bedroom-aesthetic-ideas.jpeg</image:loc>
+      <image:title>9 Romantic Bedroom Aesthetic Ideas for Your Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/neutral-home-decor-finds/</loc>
+    <lastmod>2026-12-04T04:11:25Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/neutral-home-decor-finds.jpeg</image:loc>
+      <image:title>9 neutral home decor finds: Elevate your interior</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-false-ceiling-design-ideas/</loc>
+    <lastmod>2026-12-04T04:08:31Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-false-ceiling-design-ideas.jpeg</image:loc>
+      <image:title>Bedroom-false-ceiling-design: 10 Bedroom False Ceiling</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/container-home-floor-plans/</loc>
+    <lastmod>2026-12-04T04:04:18Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/container-home-floor-plans.jpeg</image:loc>
+      <image:title>7 container home floor plans for tiny living spaces</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/leather-platform-bed-frame-15-chic-headboard-ideas/</loc>
+    <lastmod>2026-12-04T04:00:50Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/leather-platform-bed-frame-15-chic-headboard-ideas.jpeg</image:loc>
+      <image:title>Leather Platform Bed Frame: 15 Chic Headboard Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/mountain-house-bedroom-design-guide/</loc>
+    <lastmod>2026-12-04T02:31:40Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/mountain-house-bedroom-design-guide.jpeg</image:loc>
+      <image:title>7 Mountain House Bedroom Ideas for Your Retreat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/home-office-guest-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T02:28:37Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/home-office-guest-bedroom-ideas.jpeg</image:loc>
+      <image:title>7 home office guest bedroom Design Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/compact-bedroom-storage/</loc>
+    <lastmod>2026-12-04T02:25:36Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>0 Compact Bedroom Storage: Expert Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cozy-inviting-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T02:24:51Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cozy-inviting-bedroom-ideas.jpeg</image:loc>
+      <image:title>7 cozy inviting bedroom ideas: Top Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bathroom-holiday-decor-ideas/</loc>
+    <lastmod>2026-12-04T02:21:03Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bathroom-holiday-decor-ideas.jpeg</image:loc>
+      <image:title>1 bathroom holiday decor ideas for your festive home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/kids-bedroom-design-ideas/</loc>
+    <lastmod>2026-12-04T02:19:28Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/kids-bedroom-design-ideas.jpeg</image:loc>
+      <image:title>7 Kids Bedroom Design Ideas for Cool Spaces</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/leopard-print-shaggy-rug-design-guide/</loc>
+    <lastmod>2026-12-04T02:13:19Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/leopard-print-shaggy-rug-design-guide.jpeg</image:loc>
+      <image:title>7 leopard print shaggy rug: Modern Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/fairy-light-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T02:09:47Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/fairy-light-bedroom-ideas.jpeg</image:loc>
+      <image:title>8 fairy light bedroom ideas for a cozy sanctuary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/organic-modern-amazon-decor-bedroom-guide/</loc>
+    <lastmod>2026-12-04T02:06:23Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/organic-modern-amazon-decor-bedroom-guide.jpeg</image:loc>
+      <image:title>10 organic modern amazon decor: Bedroom Style Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/ikea-kallax-shelving-hacks/</loc>
+    <lastmod>2026-12-04T02:02:21Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/ikea-kallax-shelving-hacks.jpeg</image:loc>
+      <image:title>7 ikea kallax shelving hacks: bedroom storage</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/amazon-home-decor-favorites/</loc>
+    <lastmod>2026-12-04T01:58:59Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/amazon-home-decor-favorites.jpeg</image:loc>
+      <image:title>7 Amazon Home Decor Favorites for a Warm Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/calm-minimalist-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T01:55:54Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/calm-minimalist-bedroom-ideas.jpeg</image:loc>
+      <image:title>2 Calm Minimalist Bedroom Ideas: The Ultimate Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/trending-home-decor-finds/</loc>
+    <lastmod>2026-12-04T01:54:16Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/trending-home-decor-finds.jpeg</image:loc>
+      <image:title>Trending-home-decor-finds: 5 trending home decor finds</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cloffice-ideas-maximize-home-workspace/</loc>
+    <lastmod>2026-12-04T01:52:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cloffice-ideas-maximize-home-workspace.jpeg</image:loc>
+      <image:title>7 cloffice ideas to maximize your home workspace</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/moody-black-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T01:48:57Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/moody-black-bedroom-ideas.jpeg</image:loc>
+      <image:title>10 Moody Black Bedroom Ideas for Stylish Homes</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/brown-area-rug-ideas/</loc>
+    <lastmod>2026-12-04T01:44:45Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/brown-area-rug-ideas.jpeg</image:loc>
+      <image:title>9 brown area rug ideas: Master Home Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/spacious-bedroom-layout-ideas/</loc>
+    <lastmod>2026-12-04T01:41:34Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/spacious-bedroom-layout-ideas.jpeg</image:loc>
+      <image:title>8 Spacious Bedroom Layout Ideas for Your Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cream-farmhouse-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T01:38:27Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cream-farmhouse-bedroom-ideas.jpeg</image:loc>
+      <image:title>7 cream farmhouse bedroom: Best Decor Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/relaxing-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T01:35:40Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/relaxing-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>5 relaxing bedroom decor ideas for better sleep</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/retro-interior-design-styles-inspiration/</loc>
+    <lastmod>2026-12-04T01:33:43Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/retro-interior-design-styles-inspiration.jpeg</image:loc>
+      <image:title>7 Retro Interior Design Styles to Inspire You</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/built-in-closet-wall-ideas/</loc>
+    <lastmod>2026-12-04T01:30:34Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/built-in-closet-wall-ideas.jpeg</image:loc>
+      <image:title>Built-in-closet-wall-ideas: 7 Built-In Closet Wall Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/sleek-modern-bedroom-design/</loc>
+    <lastmod>2026-12-04T01:27:24Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/sleek-modern-bedroom-design.jpeg</image:loc>
+      <image:title>7 sleek modern bedroom design ideas to try</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/guest-room-office-combo/</loc>
+    <lastmod>2026-12-04T01:24:17Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>0 guest room office combo: Pro Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-apartment-decorating-ideas/</loc>
+    <lastmod>2026-12-04T01:23:38Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-apartment-decorating-ideas.jpeg</image:loc>
+      <image:title>Small-apartment-decorating-ideas: 9 Small Apartment</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/sage-green-washed-cotton-duvet-20-beautiful-sage-green/</loc>
+    <lastmod>2026-12-04T01:20:32Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/sage-green-washed-cotton-duvet-20-beautiful-sage-green.jpeg</image:loc>
+      <image:title>Sage Green Washed Cotton Duvet: 20 Beautiful Sage Green</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/christmas-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T01:18:53Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/christmas-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>3 christmas bedroom decor ideas: Cozy Style Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/couples-bedroom-storage-ottoman-ideas/</loc>
+    <lastmod>2026-12-04T01:17:20Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/couples-bedroom-storage-ottoman-ideas.jpeg</image:loc>
+      <image:title>8 Couples Bedroom Storage Ottoman Ideas for 2025</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cabin-farmhouse-bedroom-decor/</loc>
+    <lastmod>2026-12-04T01:14:37Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cabin-farmhouse-bedroom-decor.jpeg</image:loc>
+      <image:title>7 Cabin Farmhouse Bedroom Decor Tips for a Cozy Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/fantasy-bedroom-aesthetic/</loc>
+    <lastmod>2026-12-04T01:11:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/fantasy-bedroom-aesthetic.jpeg</image:loc>
+      <image:title>10 Fantasy Bedroom Aesthetic Ideas for Charm</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bohemian-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T01:07:39Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bohemian-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>7 Bohemian Bedroom Decor Ideas for a Chic Sanctuary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/hotel-style-bedroom-suite-design-secrets/</loc>
+    <lastmod>2026-12-04T01:04:48Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/hotel-style-bedroom-suite-design-secrets.jpeg</image:loc>
+      <image:title>11 hotel style bedroom suite: Design Secrets</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/ikea-pax-wardrobe-hacks/</loc>
+    <lastmod>2026-12-04T01:00:38Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/ikea-pax-wardrobe-hacks.jpeg</image:loc>
+      <image:title>7 ikea pax wardrobe hacks for a custom look</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-before-and-after-makeovers/</loc>
+    <lastmod>2026-12-04T00:57:44Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-before-and-after-makeovers.jpeg</image:loc>
+      <image:title>8 bedroom before and after: Stunning Home Makeovers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/fall-dorm-room-decor-ideas/</loc>
+    <lastmod>2026-12-04T00:54:46Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/fall-dorm-room-decor-ideas.jpeg</image:loc>
+      <image:title>Fall-dorm-room-decor: 7 fall dorm room decor</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/master-suite-bedroom-layout-ideas/</loc>
+    <lastmod>2026-12-04T00:51:40Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/master-suite-bedroom-layout-ideas.jpeg</image:loc>
+      <image:title>7 Master Suite Bedroom Layout Ideas for Luxury</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/earthy-bedroom-paint-colors/</loc>
+    <lastmod>2026-12-04T00:48:28Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/earthy-bedroom-paint-colors.jpeg</image:loc>
+      <image:title>6 earthy bedroom paint colors: Cozy Clay Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/home-office-in-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T00:45:52Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/home-office-in-bedroom-ideas.jpeg</image:loc>
+      <image:title>10 home office in bedroom ideas: Smart Workspace Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/gray-and-maroon-bedroom/</loc>
+    <lastmod>2026-12-04T00:42:20Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/gray-and-maroon-bedroom.jpeg</image:loc>
+      <image:title>9 gray and maroon bedroom: Stylish Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/principal-bedroom-inspiration/</loc>
+    <lastmod>2026-12-04T00:39:13Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/principal-bedroom-inspiration.jpeg</image:loc>
+      <image:title>13 principal bedroom inspiration: Design Trends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cutecore-bedroom-ideas/</loc>
+    <lastmod>2026-12-04T00:34:30Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cutecore-bedroom-ideas.jpeg</image:loc>
+      <image:title>2 Cutecore Bedroom Ideas for a Dreamy Space</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/modern-bedroom-makeover-ideas/</loc>
+    <lastmod>2026-12-04T00:33:02Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/modern-bedroom-makeover-ideas.jpeg</image:loc>
+      <image:title>9 modern bedroom makeover ideas for a chic home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/forest-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T00:29:52Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/forest-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>8 forest bedroom decor ideas: Cozy Nature Rooms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-bedroom-study-corner/</loc>
+    <lastmod>2026-12-04T00:26:59Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-bedroom-study-corner.jpeg</image:loc>
+      <image:title>11 Small Bedroom Study Corner: Expert Setup Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/black-ceramic-tissue-box-cover-vase-decor-tips/</loc>
+    <lastmod>2026-12-04T00:22:51Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/black-ceramic-tissue-box-cover-vase-decor-tips.jpeg</image:loc>
+      <image:title>8 black ceramic tissue box cover: Vase Decor Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cozy-modern-interior-design/</loc>
+    <lastmod>2026-12-04T00:19:50Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cozy-modern-interior-design.jpeg</image:loc>
+      <image:title>7 Cozy Modern Interior Design Tips for Your Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/farmhouse-bedroom-furniture-guide/</loc>
+    <lastmod>2026-12-04T00:17:13Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/farmhouse-bedroom-furniture-guide.jpeg</image:loc>
+      <image:title>1 farmhouse bedroom furniture guide for timeless style</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/olive-green-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T00:15:53Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/olive-green-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>7 Olive Green Bedroom Decor Ideas for Designers</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-office-ideas-small-spaces/</loc>
+    <lastmod>2026-12-04T00:07:04Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-office-ideas-small-spaces.jpeg</image:loc>
+      <image:title>8 bedroom office ideas small spaces: Expert Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/budget-bedroom-decor-ideas/</loc>
+    <lastmod>2026-12-04T00:03:53Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/budget-bedroom-decor-ideas.jpeg</image:loc>
+      <image:title>8 budget bedroom decor ideas for a luxe home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/luxury-bedroom-accessories-design-guide/</loc>
+    <lastmod>2026-12-04T00:00:52Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/luxury-bedroom-accessories-design-guide.jpeg</image:loc>
+      <image:title>7 luxury bedroom accessories: Elevate Your Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/walnut-arched-glass-wardrobe/</loc>
+    <lastmod>2026-12-03T23:57:50Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>0 Walnut Arched Glass Wardrobe: Luxury Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/wabi-sabi-stone-decor-guide/</loc>
+    <lastmod>2026-12-03T23:57:03Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/wabi-sabi-stone-decor-guide.jpeg</image:loc>
+      <image:title>Wabi-sabi-stone-decor: 8 wabi-sabi stone decor Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/amazon-bedroom-furniture-ideas-2025/</loc>
+    <lastmod>2026-12-03T23:53:53Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/amazon-bedroom-furniture-ideas-2025.jpeg</image:loc>
+      <image:title>Amazon-bedroom-furniture: 7 amazon bedroom furniture</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/fall-bedroom-decor-olive-green/</loc>
+    <lastmod>2026-12-03T23:51:12Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/fall-bedroom-decor-olive-green.jpeg</image:loc>
+      <image:title>12 Fall Bedroom Decor Olive Green Styling Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/neutral-farmhouse-bedroom-decor/</loc>
+    <lastmod>2026-12-03T23:47:17Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/neutral-farmhouse-bedroom-decor.jpeg</image:loc>
+      <image:title>9 Neutral Farmhouse Bedroom Decor: Cozy Style Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/square-flush-mount-led-light-trends/</loc>
+    <lastmod>2026-12-03T23:43:40Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/square-flush-mount-led-light-trends.jpeg</image:loc>
+      <image:title>7 square flush mount led light: Modern Trends</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/glamorous-luxury-bedroom-design-ideas/</loc>
+    <lastmod>2026-12-03T23:40:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/glamorous-luxury-bedroom-design-ideas.jpeg</image:loc>
+      <image:title>9 glamorous luxury bedroom Ideas for an Elite Retreat</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/guest-bedroom-office-combo/</loc>
+    <lastmod>2026-12-03T23:37:39Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>0 Guest Bedroom Office Combo Design Ideas for You</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/terracotta-bedroom-decor/</loc>
+    <lastmod>2026-12-03T23:37:05Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/terracotta-bedroom-decor.jpeg</image:loc>
+      <image:title>4 Terracotta Bedroom Decor Tips for a Warm Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/tiny-bedroom-ideas-2/</loc>
+    <lastmod>2026-12-03T23:35:04Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/tiny-bedroom-ideas-2.jpeg</image:loc>
+      <image:title>7 Tiny Bedroom Ideas: Smart Small Space Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-moodboard-ideas-sanctuary/</loc>
+    <lastmod>2026-12-03T23:31:56Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-moodboard-ideas-sanctuary.jpeg</image:loc>
+      <image:title>12 bedroom moodboard ideas for a Serene Sanctuary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cream-geometric-area-rug-guide/</loc>
+    <lastmod>2026-12-03T23:28:26Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cream-geometric-area-rug-guide.jpeg</image:loc>
+      <image:title>7 Cream Geometric Area Rug Ideas for Your Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/main-bedroom-makeover-ideas/</loc>
+    <lastmod>2026-12-03T23:25:34Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/main-bedroom-makeover-ideas.jpeg</image:loc>
+      <image:title>11 main bedroom makeover ideas for your home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/primary-bedroom-design-ideas/</loc>
+    <lastmod>2026-12-03T23:21:47Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/primary-bedroom-design-ideas.jpeg</image:loc>
+      <image:title>7 primary bedroom design ideas: Style Your Sanctuary</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-foyer-decorating-ideas/</loc>
+    <lastmod>2026-12-03T23:19:00Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-foyer-decorating-ideas.jpeg</image:loc>
+      <image:title>Small-foyer-decorating-ideas: 7 small foyer decorating ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/luxury-interior-design-bedroom-ideas/</loc>
+    <lastmod>2026-12-03T23:15:56Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/luxury-interior-design-bedroom-ideas.jpeg</image:loc>
+      <image:title>8 luxury interior design: Dream Bedroom Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/curated-amazon-home-decor-refresh/</loc>
+    <lastmod>2026-12-03T23:12:50Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/curated-amazon-home-decor-refresh.jpeg</image:loc>
+      <image:title>11 curated amazon home decor: Stylish Style Refresh</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/non-conforming-bedroom-design/</loc>
+    <lastmod>2026-12-03T23:06:57Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/non-conforming-bedroom-design.jpeg</image:loc>
+      <image:title>8 non-conforming bedroom: Stylish Guest Space Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/sage-green-bedroom-decor-2/</loc>
+    <lastmod>2026-12-03T22:58:54Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/sage-green-bedroom-decor-2.jpeg</image:loc>
+      <image:title>Sage-green-bedroom-decor: 9 Sage Green Bedroom Decor Styles</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/clean-girl-luxury-bedroom/</loc>
+    <lastmod>2026-12-03T14:19:07Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/clean-girl-luxury-bedroom.jpeg</image:loc>
+      <image:title>9 Clean Girl Luxury Bedroom Ideas for Style</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/french-home-decor-amazon-bedroom-essentials/</loc>
+    <lastmod>2026-12-03T14:15:33Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/french-home-decor-amazon-bedroom-essentials.jpeg</image:loc>
+      <image:title>French-home-decor-amazon: 8 French Home Decor Amazon</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/linen-fabric-chandelier-trends-2025/</loc>
+    <lastmod>2026-12-03T14:12:39Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/linen-fabric-chandelier-trends-2025.jpeg</image:loc>
+      <image:title>8 Linen Fabric Chandelier Trends for 2025</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/modern-room-wall-decor-ideas/</loc>
+    <lastmod>2026-12-03T14:08:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/modern-room-wall-decor-ideas.jpeg</image:loc>
+      <image:title>7 modern room wall decor Ideas for Your Home</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/cozy-winter-bedding-bedroom-ideas/</loc>
+    <lastmod>2026-12-03T14:05:02Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/cozy-winter-bedding-bedroom-ideas.jpeg</image:loc>
+      <image:title>7 cozy winter bedding: Holiday Bedroom Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/sage-green-bedroom-decor/</loc>
+    <lastmod>2026-12-03T14:01:23Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/sage-green-bedroom-decor.jpeg</image:loc>
+      <image:title>7 Sage Green Bedroom Decor Ideas for Comfort</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/grunge-bedroom-gaming-setup/</loc>
+    <lastmod>2026-12-03T13:57:45Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/grunge-bedroom-gaming-setup.jpeg</image:loc>
+      <image:title>4 grunge bedroom gaming setup: Edgy Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/teen-girl-bedroom-decorating-ideas/</loc>
+    <lastmod>2026-12-03T13:52:29Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/teen-girl-bedroom-decorating-ideas.jpeg</image:loc>
+      <image:title>8 Teen Girl Bedroom Decorating Ideas for Chic Spaces</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/warm-beige-minimalist-bedroom-2/</loc>
+    <lastmod>2026-12-03T12:05:35Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/warm-beige-minimalist-bedroom-2.jpeg</image:loc>
+      <image:title>7 warm beige minimalist bedroom: Best Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/minimalist-grunge-bedroom-ideas/</loc>
+    <lastmod>2026-12-03T11:51:33Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/minimalist-grunge-bedroom-ideas.jpeg</image:loc>
+      <image:title>7 minimalist grunge bedroom ideas: Serene Design</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/warm-beige-minimalist-bedroom/</loc>
+    <lastmod>2026-12-03T11:28:27Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/warm-beige-minimalist-bedroom.jpeg</image:loc>
+      <image:title>10 Warm Beige Minimalist Bedroom Designs to Try</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/amazon-home-decor-finds-luxury-guide/</loc>
+    <lastmod>2026-12-03T11:15:30Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/amazon-home-decor-finds-luxury-guide.jpeg</image:loc>
+      <image:title>7 amazon home decor finds: Luxury Style Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/traditional-bedroom-furniture-ideas/</loc>
+    <lastmod>2026-12-03T11:11:53Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/traditional-bedroom-furniture-ideas.jpeg</image:loc>
+      <image:title>9 traditional bedroom furniture: Timeless Design Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/ikea-kallax-bedroom-hacks/</loc>
+    <lastmod>2026-12-03T11:07:43Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/ikea-kallax-bedroom-hacks.jpeg</image:loc>
+      <image:title>7 IKEA KALLAX Bedroom Hacks: Smart Space Solutions</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/closet-organization-ideas/</loc>
+    <lastmod>2026-12-03T11:04:32Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>0 Closet Organization Ideas for a Tidy Bedroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/amazon-home-decor-finds-luxury-home-decor-ideas/</loc>
+    <lastmod>2026-12-02T20:35:41Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/amazon-home-decor-finds-luxury-home-decor-ideas.jpeg</image:loc>
+      <image:title>Amazon Home Decor Finds: Luxury Home Decor Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/modern-kitchen-ideas/</loc>
+    <lastmod>2026-12-02T20:30:27Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/modern-kitchen-ideas.jpeg</image:loc>
+      <image:title>Traditional Bedroom Furniture: 15 Modern Kitchen Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/ikea-kallax-bedroom-hacks-18-genius-ikea-kallax-bedroom/</loc>
+    <lastmod>2026-12-02T20:29:04Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/ikea-kallax-bedroom-hacks-18-genius-ikea-kallax-bedroom.webp</image:loc>
+      <image:title>Ikea Kallax Bedroom Hacks: 18 Genius IKEA KALLAX Bedroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/minimalist-grunge-bedroom-ideas-grunge-bedrooms-are-back/</loc>
+    <lastmod>2026-12-02T20:22:03Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/minimalist-grunge-bedroom-ideas-grunge-bedrooms-are-back.webp</image:loc>
+      <image:title>Minimalist Grunge Bedroom Ideas: Grunge Bedrooms Are Back</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/warm-beige-minimalist-bedroom-top-10-best-beige-bedroom/</loc>
+    <lastmod>2026-12-02T17:07:48Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/warm-beige-minimalist-bedroom-top-10-best-beige-bedroom.jpeg</image:loc>
+      <image:title>Warm Beige Minimalist Bedroom: Top 10 Best Beige Bedroom</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/closet-organization-ideas-closet-ideas/</loc>
+    <lastmod>2026-12-02T17:03:05Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
+      <image:title>Closet Organization Ideas: Closet Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/shared-bedroom-ideas-for-kids/</loc>
+    <lastmod>2026-12-02T15:11:01Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/shared-bedroom-ideas-for-kids.jpeg</image:loc>
+      <image:title>Shared Bedroom Layout Ideas: 12 Shared Bedroom Ideas</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/shared-bedroom-layout-ideas/</loc>
+    <lastmod>2026-12-01T17:25:20Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/shared-bedroom-layout-ideas.jpeg</image:loc>
+      <image:title>17 Genius shared bedroom layout ideas for kids: Expert Design Tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-apartment-room-design/</loc>
+    <lastmod>2026-12-01T17:12:07Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-apartment-room-design.jpeg</image:loc>
+      <image:title>15 small apartment room design on a budget tips</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-photo-pose-ideas/</loc>
+    <lastmod>2026-12-01T15:54:24Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-photo-pose-ideas.jpeg</image:loc>
+      <image:title>bedroom photo pose ideas: 20 Aesthetic Bedroom inspo</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/warm-minimalism-bedroom-ideas/</loc>
+    <lastmod>2026-12-01T15:36:59Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/warm-minimalism-bedroom-ideas.jpeg</image:loc>
+      <image:title>warm minimalism bedroom ideas: Warm minimalism trend</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/unique-home-design-ideas/</loc>
+    <lastmod>2026-12-01T14:54:57Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/unique-home-design-ideas.jpeg</image:loc>
+      <image:title>12 Unique Home Design Ideas: Inspiring Spaces</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/this-twitter-account-shares-examples-of-home-design-done-rig/</loc>
+    <lastmod>2026-12-01T14:24:55Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/this-twitter-account-shares-examples-of-home-design-done-rig.jpeg</image:loc>
+      <image:title>This Twitter Account Shares Examples Of Home Design Done…</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://office-makeover.github.io/stylish-home-decor-ideas-for-real-life-homes-4/</loc>
@@ -10505,16 +11745,6 @@
     <image:image>
       <image:loc>https://office-makeover.github.io/assets/images/11-incredible-ikea-hacks.jpg</image:loc>
       <image:title>11 Incredible IKEA Hacks for Your Home Makeover</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://office-makeover.github.io/kloomy-com-ssl-handshake-failed-error-525/</loc>
-    <lastmod>2026-09-18T19:21:40Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <image:image>
-      <image:loc>https://office-makeover.github.io/assets/images/default-hero.jpg</image:loc>
-      <image:title>7 Fixes for kloomy.com: SSL Handshake Failed Error 525</image:title>
     </image:image>
   </url>
   <url>
