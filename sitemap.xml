@@ -3,9 +3,89 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://office-makeover.github.io/</loc>
-    <lastmod>2026-12-06T06:56:12Z</lastmod>
+    <lastmod>2026-12-13T12:53:09Z</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/bedroom-string-lights-ideas-guide/</loc>
+    <lastmod>2026-12-07T19:29:40Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/bedroom-string-lights-ideas-guide.jpeg</image:loc>
+      <image:title>9 bedroom string lights ideas: Design Guide</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/farmhouse-bedroom-bed-placement-tips/</loc>
+    <lastmod>2026-12-07T19:25:12Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/farmhouse-bedroom-bed-placement-tips.jpeg</image:loc>
+      <image:title>9 Farmhouse Bedroom Bed Placement Tips for Style</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/small-bedroom-aesthetic/</loc>
+    <lastmod>2026-12-06T22:46:22Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/small-bedroom-aesthetic.jpeg</image:loc>
+      <image:title>8 small bedroom aesthetic: Designs for Cozy Rooms</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/craft-room-office-combo-2/</loc>
+    <lastmod>2026-12-06T22:42:19Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/craft-room-office-combo-2.jpeg</image:loc>
+      <image:title>9 craft room office combo Layouts for Productivity</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/stunning-room-design-makeovers/</loc>
+    <lastmod>2026-12-06T22:38:44Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/stunning-room-design-makeovers.jpeg</image:loc>
+      <image:title>9 room design makeovers: Stunning Home Results</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/hotel-style-bedding-ideas/</loc>
+    <lastmod>2026-12-06T22:34:38Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/hotel-style-bedding-ideas.jpeg</image:loc>
+      <image:title>7 hotel style bedding ideas for a luxury room</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/plush-bedding-sets-luxury-layering/</loc>
+    <lastmod>2026-12-06T22:29:47Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/plush-bedding-sets-luxury-layering.jpeg</image:loc>
+      <image:title>10 Plush Bedding Sets: How to Layer Your Luxury Bed</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://office-makeover.github.io/leather-platform-bed-frame-guide/</loc>
+    <lastmod>2026-12-06T17:23:26Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://office-makeover.github.io/assets/images/leather-platform-bed-frame-guide.jpeg</image:loc>
+      <image:title>7 leather platform bed frame: Modern Style Guide</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://office-makeover.github.io/black-and-white-bedroom-decor/</loc>
